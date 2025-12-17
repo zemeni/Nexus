@@ -49,6 +49,9 @@ function App() {
     const filteredOffers = offers.filter((offer) => {
         const typeMatch =
             !selectedType || offer.type === selectedType;
+        console.log("type match ::", typeMatch);
+        console.log("selected type::", selectedType);
+        console.log("offer type::", offer.type);
 
         const locationMatch =
             !selectedLocation || offer.location === selectedLocation;

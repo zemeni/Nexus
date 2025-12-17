@@ -33,6 +33,20 @@ export default function Header({ selectedType, onTypeSelect }) {
                     >
                         Restaurants
                     </button>
+
+                    <button
+                        onClick={() => onTypeSelect("Automobiles")}
+                        className={buttonClass("Automobiles")}
+                    >
+                        Automobiles
+                    </button>
+
+                    <button
+                        onClick={() => onTypeSelect("Other")}
+                        className={buttonClass("Other")}
+                    >
+                        Other
+                    </button>
                 </nav>
 
             </div>
